@@ -1,0 +1,6 @@
+framework module Pods_FinalProject_Lamya {
+  umbrella header "Pods-FinalProject-Lamya-umbrella.h"
+
+  export *
+  module * { export * }
+}

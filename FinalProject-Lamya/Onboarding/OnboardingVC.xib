@@ -1,0 +1,259 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="21507" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_12" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="21505"/>
+        <capability name="Named colors" minToolsVersion="9.0"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner" customClass="OnboardingVC" customModule="FinalProject_Lamya" customModuleProvider="target">
+            <connections>
+                <outlet property="arabicRadioButton" destination="nb8-6g-xAu" id="w9I-Hh-an6"/>
+                <outlet property="confirmButton" destination="Gx6-Pc-nuT" id="tAm-7Y-JE9"/>
+                <outlet property="englishRadioButton" destination="qgB-xP-S2g" id="xeh-SG-FJ5"/>
+                <outlet property="languageSelectionView" destination="KND-U1-OTt" id="0Ki-qe-xUz"/>
+                <outlet property="loginButton" destination="81w-xi-lcD" id="KMn-UX-sWr"/>
+                <outlet property="onboardingCollectionView" destination="Hgr-3i-idt" id="Sxb-mn-mEs"/>
+                <outlet property="pageControl" destination="lJD-za-Kjx" id="7Tx-lx-mQP"/>
+                <outlet property="registerButton" destination="0Z9-Aj-n6u" id="0jq-gS-82D"/>
+                <outlet property="view" destination="i5M-Pr-FkT" id="sfx-zR-JGt"/>
+                <outlet property="welcomeLabel" destination="oBp-mz-lgv" id="igx-yv-Pxa"/>
+            </connections>
+        </placeholder>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <view clearsContextBeforeDrawing="NO" contentMode="scaleToFill" id="i5M-Pr-FkT">
+            <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+            <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+            <subviews>
+                <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="pYi-AJ-IBb">
+                    <rect key="frame" x="32" y="136" width="329" height="472"/>
+                    <subviews>
+                        <collectionView clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="scaleToFill" pagingEnabled="YES" dataMode="none" translatesAutoresizingMaskIntoConstraints="NO" id="Hgr-3i-idt">
+                            <rect key="frame" x="0.0" y="0.0" width="329" height="328"/>
+                            <color key="backgroundColor" white="0.0" alpha="0.0" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                            <constraints>
+                                <constraint firstAttribute="height" constant="328" id="EAF-fo-ywU"/>
+                            </constraints>
+                            <collectionViewFlowLayout key="collectionViewLayout" scrollDirection="horizontal" minimumLineSpacing="10" minimumInteritemSpacing="10" id="amX-Xk-v2C">
+                                <size key="itemSize" width="128" height="128"/>
+                                <size key="headerReferenceSize" width="0.0" height="0.0"/>
+                                <size key="footerReferenceSize" width="0.0" height="0.0"/>
+                                <inset key="sectionInset" minX="0.0" minY="0.0" maxX="0.0" maxY="0.0"/>
+                            </collectionViewFlowLayout>
+                        </collectionView>
+                        <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" distribution="fillEqually" spacing="2" translatesAutoresizingMaskIntoConstraints="NO" id="1uZ-jS-acW">
+                            <rect key="frame" x="58" y="336" width="212" height="136"/>
+                            <subviews>
+                                <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Welcome Back" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="oBp-mz-lgv">
+                                    <rect key="frame" x="0.0" y="0.0" width="212" height="44"/>
+                                    <color key="backgroundColor" systemColor="labelColor"/>
+                                    <color key="tintColor" name="Color"/>
+                                    <fontDescription key="fontDescription" name="Avenir-Medium" family="Avenir" pointSize="32"/>
+                                    <color key="textColor" name="Color"/>
+                                    <color key="highlightedColor" name="Color"/>
+                                </label>
+                                <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Enjoy your favourite movies" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="eDa-GI-5v8">
+                                    <rect key="frame" x="0.0" y="46" width="212" height="44"/>
+                                    <fontDescription key="fontDescription" name=".AppleSystemUIFont" family=".AppleSystemUIFont" pointSize="17"/>
+                                    <color key="textColor" name="Color"/>
+                                    <nil key="highlightedColor"/>
+                                </label>
+                                <pageControl opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" numberOfPages="3" translatesAutoresizingMaskIntoConstraints="NO" id="lJD-za-Kjx">
+                                    <rect key="frame" x="0.0" y="92" width="212" height="44"/>
+                                    <color key="tintColor" name="AccentColor"/>
+                                    <color key="currentPageIndicatorTintColor" name="IconColor"/>
+                                    <connections>
+                                        <action selector="pageControl:" destination="-1" eventType="valueChanged" id="2LL-y5-YLs"/>
+                                    </connections>
+                                </pageControl>
+                            </subviews>
+                        </stackView>
+                    </subviews>
+                    <color key="backgroundColor" systemColor="labelColor"/>
+                    <constraints>
+                        <constraint firstItem="Hgr-3i-idt" firstAttribute="leading" secondItem="pYi-AJ-IBb" secondAttribute="leading" id="1RU-aM-7xH"/>
+                        <constraint firstItem="Hgr-3i-idt" firstAttribute="top" secondItem="pYi-AJ-IBb" secondAttribute="top" id="JTu-hV-vwh"/>
+                        <constraint firstAttribute="bottom" secondItem="1uZ-jS-acW" secondAttribute="bottom" id="QEi-dY-EuT"/>
+                        <constraint firstItem="1uZ-jS-acW" firstAttribute="top" secondItem="Hgr-3i-idt" secondAttribute="bottom" constant="8" id="UAL-eb-K5S"/>
+                        <constraint firstAttribute="trailing" secondItem="Hgr-3i-idt" secondAttribute="trailing" id="aWg-PE-lET"/>
+                        <constraint firstItem="1uZ-jS-acW" firstAttribute="leading" secondItem="pYi-AJ-IBb" secondAttribute="leading" constant="58" id="lpd-et-LWF"/>
+                        <constraint firstAttribute="height" constant="472" id="wf7-H8-TBY"/>
+                        <constraint firstAttribute="trailing" secondItem="1uZ-jS-acW" secondAttribute="trailing" constant="59" id="zPP-TP-5k3"/>
+                    </constraints>
+                </view>
+                <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" distribution="fillEqually" spacing="15" translatesAutoresizingMaskIntoConstraints="NO" id="Ncp-k8-7vG">
+                    <rect key="frame" x="32" y="638" width="329" height="186"/>
+                    <subviews>
+                        <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="81w-xi-lcD">
+                            <rect key="frame" x="0.0" y="0.0" width="329" height="52"/>
+                            <color key="backgroundColor" name="IconColor"/>
+                            <color key="tintColor" name="Color"/>
+                            <state key="normal" title="Button"/>
+                            <buttonConfiguration key="configuration" style="plain" title="Login">
+                                <fontDescription key="titleFontDescription" name="AvenirNext-Bold" family="Avenir Next" pointSize="20"/>
+                            </buttonConfiguration>
+                            <connections>
+                                <action selector="loginButtons:" destination="-1" eventType="touchUpInside" id="uU4-DS-Z6T"/>
+                            </connections>
+                        </button>
+                        <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="0Z9-Aj-n6u">
+                            <rect key="frame" x="0.0" y="67" width="329" height="52"/>
+                            <color key="tintColor" name="Color"/>
+                            <state key="normal" title="Button"/>
+                            <buttonConfiguration key="configuration" style="plain">
+                                <attributedString key="attributedTitle">
+                                    <fragment content="Register">
+                                        <attributes>
+                                            <font key="NSFont" size="20" name="AvenirNext-Bold"/>
+                                        </attributes>
+                                    </fragment>
+                                </attributedString>
+                            </buttonConfiguration>
+                            <connections>
+                                <action selector="registerButton:" destination="-1" eventType="touchUpInside" id="fXE-Bo-Ush"/>
+                            </connections>
+                        </button>
+                        <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="By sign in or sign up, you agree to our Terms of Service and Privacy Policy " textAlignment="center" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="4kp-Bk-tRI">
+                            <rect key="frame" x="0.0" y="134" width="329" height="52"/>
+                            <fontDescription key="fontDescription" type="system" pointSize="12"/>
+                            <color key="textColor" name="Color"/>
+                            <nil key="highlightedColor"/>
+                        </label>
+                    </subviews>
+                    <constraints>
+                        <constraint firstAttribute="height" constant="186" id="Nj8-4Y-Ux4"/>
+                    </constraints>
+                </stackView>
+                <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="26q-Sn-Nsf">
+                    <rect key="frame" x="146" y="59" width="101" height="36"/>
+                    <constraints>
+                        <constraint firstAttribute="height" constant="36" id="5Dm-xf-7yy"/>
+                    </constraints>
+                    <color key="tintColor" name="MainFontColor"/>
+                    <state key="normal" title="Button"/>
+                    <buttonConfiguration key="configuration" style="plain" image="LanguageIcon" imagePadding="7">
+                        <attributedString key="attributedTitle">
+                            <fragment content="English">
+                                <attributes>
+                                    <font key="NSFont" size="14" name="AvenirNext-Bold"/>
+                                </attributes>
+                            </fragment>
+                        </attributedString>
+                    </buttonConfiguration>
+                    <connections>
+                        <action selector="chooseLanguageButton:" destination="-1" eventType="touchUpInside" id="4aa-7R-mIe"/>
+                    </connections>
+                </button>
+                <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="KND-U1-OTt">
+                    <rect key="frame" x="0.0" y="818" width="393" height="457"/>
+                    <subviews>
+                        <stackView opaque="NO" contentMode="scaleToFill" axis="vertical" translatesAutoresizingMaskIntoConstraints="NO" id="r0T-GE-X8T">
+                            <rect key="frame" x="16" y="33" width="361" height="156"/>
+                            <subviews>
+                                <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Choose language" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="2JW-BR-Nip">
+                                    <rect key="frame" x="0.0" y="0.0" width="361" height="38.333333333333336"/>
+                                    <fontDescription key="fontDescription" name="AvenirNext-DemiBold" family="Avenir Next" pointSize="28"/>
+                                    <color key="textColor" name="MainFontColor"/>
+                                    <nil key="highlightedColor"/>
+                                </label>
+                                <button opaque="NO" tag="1" contentMode="scaleToFill" contentHorizontalAlignment="fill" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" id="nb8-6g-xAu">
+                                    <rect key="frame" x="0.0" y="38.333333333333336" width="361" height="76.333333333333314"/>
+                                    <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                    <color key="tintColor" name="MainFontColor"/>
+                                    <state key="normal" title="Button"/>
+                                    <buttonConfiguration key="configuration" style="plain" image="circle" catalog="system" imagePlacement="trailing" title="Arabic">
+                                        <fontDescription key="titleFontDescription" name="AvenirNext-DemiBold" family="Avenir Next" pointSize="20"/>
+                                    </buttonConfiguration>
+                                    <connections>
+                                        <action selector="languageOptioinSelected:" destination="-1" eventType="touchUpInside" id="BYw-Tm-iJF"/>
+                                    </connections>
+                                </button>
+                                <button opaque="NO" tag="2" contentMode="scaleToFill" contentHorizontalAlignment="fill" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" id="qgB-xP-S2g">
+                                    <rect key="frame" x="0.0" y="114.66666666666667" width="361" height="41.333333333333329"/>
+                                    <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                    <color key="tintColor" name="MainFontColor"/>
+                                    <state key="normal" title="Button"/>
+                                    <buttonConfiguration key="configuration" style="plain" image="circle" catalog="system" imagePlacement="trailing" title="English">
+                                        <fontDescription key="titleFontDescription" name="AvenirNext-DemiBold" family="Avenir Next" pointSize="20"/>
+                                    </buttonConfiguration>
+                                    <connections>
+                                        <action selector="languageOptioinSelected:" destination="-1" eventType="touchUpInside" id="Dbj-Am-6eH"/>
+                                    </connections>
+                                </button>
+                            </subviews>
+                            <constraints>
+                                <constraint firstAttribute="height" constant="156" id="xzN-lH-1P5"/>
+                            </constraints>
+                        </stackView>
+                        <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="Gx6-Pc-nuT">
+                            <rect key="frame" x="16" y="351" width="361" height="56"/>
+                            <color key="backgroundColor" name="IconColor"/>
+                            <constraints>
+                                <constraint firstAttribute="height" constant="56" id="8G4-Rc-R0a"/>
+                            </constraints>
+                            <color key="tintColor" systemColor="labelColor"/>
+                            <state key="normal" title="Button"/>
+                            <buttonConfiguration key="configuration" style="plain" title="Confirm">
+                                <fontDescription key="titleFontDescription" name="AvenirNext-Bold" family="Avenir Next" pointSize="20"/>
+                            </buttonConfiguration>
+                            <connections>
+                                <action selector="confirmButton:" destination="-1" eventType="touchUpInside" id="LfB-NR-9qs"/>
+                            </connections>
+                        </button>
+                    </subviews>
+                    <color key="backgroundColor" name="IconColor2"/>
+                    <constraints>
+                        <constraint firstItem="r0T-GE-X8T" firstAttribute="top" secondItem="KND-U1-OTt" secondAttribute="top" constant="33" id="4yS-07-XAM"/>
+                        <constraint firstAttribute="height" constant="457" id="AHS-Op-LVW"/>
+                        <constraint firstItem="r0T-GE-X8T" firstAttribute="leading" secondItem="KND-U1-OTt" secondAttribute="leading" constant="16" id="CWZ-RK-FsO"/>
+                        <constraint firstAttribute="trailing" secondItem="r0T-GE-X8T" secondAttribute="trailing" constant="16" id="P36-Gy-vu6"/>
+                        <constraint firstAttribute="trailing" secondItem="Gx6-Pc-nuT" secondAttribute="trailing" constant="16" id="Thz-ol-Tsf"/>
+                        <constraint firstAttribute="bottom" secondItem="Gx6-Pc-nuT" secondAttribute="bottom" constant="50" id="bOS-id-L2m"/>
+                        <constraint firstItem="Gx6-Pc-nuT" firstAttribute="leading" secondItem="KND-U1-OTt" secondAttribute="leading" constant="16" id="oWt-pj-nd5"/>
+                    </constraints>
+                </view>
+            </subviews>
+            <viewLayoutGuide key="safeArea" id="fnl-2z-Ty3"/>
+            <color key="backgroundColor" systemColor="labelColor"/>
+            <constraints>
+                <constraint firstItem="Ncp-k8-7vG" firstAttribute="leading" secondItem="pYi-AJ-IBb" secondAttribute="leading" id="CRZ-hl-wRM"/>
+                <constraint firstItem="26q-Sn-Nsf" firstAttribute="top" secondItem="fnl-2z-Ty3" secondAttribute="top" id="LNK-Ad-gVq"/>
+                <constraint firstItem="Ncp-k8-7vG" firstAttribute="trailing" secondItem="pYi-AJ-IBb" secondAttribute="trailing" id="S76-Cd-WqQ"/>
+                <constraint firstItem="26q-Sn-Nsf" firstAttribute="centerX" secondItem="fnl-2z-Ty3" secondAttribute="centerX" id="aad-Ce-3Lm"/>
+                <constraint firstItem="fnl-2z-Ty3" firstAttribute="trailing" secondItem="pYi-AJ-IBb" secondAttribute="trailing" constant="32" id="bCy-MO-2fk"/>
+                <constraint firstItem="pYi-AJ-IBb" firstAttribute="leading" secondItem="fnl-2z-Ty3" secondAttribute="leading" constant="32" id="kXD-xI-EJj"/>
+                <constraint firstItem="Ncp-k8-7vG" firstAttribute="top" secondItem="pYi-AJ-IBb" secondAttribute="bottom" constant="30" id="mvf-Xc-T7M"/>
+                <constraint firstItem="pYi-AJ-IBb" firstAttribute="top" secondItem="fnl-2z-Ty3" secondAttribute="top" constant="77" id="rWt-8T-qXG"/>
+                <constraint firstItem="KND-U1-OTt" firstAttribute="trailing" secondItem="fnl-2z-Ty3" secondAttribute="trailing" id="spQ-yi-Ub1"/>
+                <constraint firstItem="KND-U1-OTt" firstAttribute="leading" secondItem="fnl-2z-Ty3" secondAttribute="leading" id="wgy-s6-Ffv"/>
+                <constraint firstItem="fnl-2z-Ty3" firstAttribute="bottom" secondItem="KND-U1-OTt" secondAttribute="bottom" constant="-457" id="y8O-xH-Xut"/>
+            </constraints>
+            <point key="canvasLocation" x="101.5267175572519" y="20.422535211267608"/>
+        </view>
+    </objects>
+    <resources>
+        <image name="LanguageIcon" width="20" height="20"/>
+        <image name="circle" catalog="system" width="128" height="123"/>
+        <namedColor name="AccentColor">
+            <color red="1" green="0.79199999570846558" blue="0.15700000524520874" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </namedColor>
+        <namedColor name="Color">
+            <color red="0.94901960784313721" green="0.94901960784313721" blue="0.94901960784313721" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </namedColor>
+        <namedColor name="IconColor">
+            <color red="0.98799997568130493" green="0.76899999380111694" blue="0.20399999618530273" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </namedColor>
+        <namedColor name="IconColor2">
+            <color red="0.10196078431372549" green="0.10196078431372549" blue="0.10196078431372549" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </namedColor>
+        <namedColor name="MainFontColor">
+            <color red="0.94901960784313721" green="0.94901960784313721" blue="0.94901960784313721" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </namedColor>
+        <systemColor name="labelColor">
+            <color red="0.0" green="0.0" blue="0.0" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </systemColor>
+    </resources>
+</document>
